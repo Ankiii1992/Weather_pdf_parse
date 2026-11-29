@@ -1,9 +1,9 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/11288bc136e2c74fee834aab8d6b5ee2.pdf",
-  "last_updated": "08:44 PM IST",
-  "slot": "night",
-  "bulletin_date": "2026-11-28",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/2a214ba5d6c5d47ec2908f8e8fe61241.pdf",
+  "last_updated": "04:34 PM IST",
+  "slot": "evening",
+  "bulletin_date": "2026-11-29",
   "bulletin": {
     "morning": null,
     "midday": null,
@@ -11,54 +11,87 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The upper air cyclonic circulation over Gangetic West Bengal & neighbourhood at 1.5 km above mean sea level persists.\nThe trough from North Interior Karnataka to south Gujarat across Madhya Maharashtra persists and now seen at 0.9 km above mean sea level.\nAn upper air cyclonic circulation is likely to emerge over South Andaman Sea around 29th November 2026.\nA fresh Western Disturbance likely to affect western Himalaya region from night of 2nd December.",
+  "met_analysis": "The upper air cyclonic circulation over south Punjab & neighbourhood at 3.1 km above mean sea level persists.\nThe trough in easterlies from Southwest Bay of Bengal to Chhattisgarh across Westcentral Bay of Bengal, north Coastal Andhra Pradesh, and south Odisha at 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over Westcentral Bay of Bengal off north Andhra Pradesh coast at 3.1 km above mean sea level persists.\nThe Western Disturbance as a cyclonic circulation over North Pakistan & adjoining Jammu at 3.1 km above mean sea level persists.\nThe upper air cyclonic circulation over southeast Uttar Pradesh & neighbourhood between 3.1 & 4.5 km above mean sea level persists.\nThe upper air cyclonic circulation over Malaysia and neighbourhood and extending upto 5.8 km above mean sea level persists. It is very likely to move west-northwestwards and emerge into Malacca Strait and adjoining south Andaman Sea during next 24 hours.\nA fresh Western Disturbance likely to affect Western Himalayan Region from night of 2nd December.",
   "systems": {
-    "priority": [],
+    "priority": [
+      {
+        "type": "Western Disturbance",
+        "raw_text": "The Western Disturbance as a cyclonic circulation over North Pakistan & adjoining Jammu at 3.1 km above mean sea level persists.",
+        "form": "cyclonic_circulation",
+        "location": "North Pakistan & adjoining Jammu",
+        "level": {
+          "type": "single",
+          "min": 3.1,
+          "display": "3.1 km above MSL"
+        }
+      }
+    ],
     "uac": [
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "Gangetic West Bengal & neighbourhood",
+        "location": "south Punjab & neighbourhood",
         "level": {
           "type": "single",
-          "min": 1.5,
-          "display": "1.5 km above MSL"
+          "min": 3.1,
+          "display": "3.1 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over Gangetic West Bengal & neighbourhood at 1.5 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over south Punjab & neighbourhood at 3.1 km above mean sea level persists."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "South Andaman Sea around 29th November 2026",
-        "raw_text": "An upper air cyclonic circulation is likely to emerge over South Andaman Sea around 29th November 2026.",
-        "_warnings": [
-          "UAC missing level"
-        ]
+        "location": "Westcentral Bay of Bengal off north Andhra Pradesh coast",
+        "level": {
+          "type": "single",
+          "min": 3.1,
+          "display": "3.1 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over Westcentral Bay of Bengal off north Andhra Pradesh coast at 3.1 km above mean sea level persists."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "southeast Uttar Pradesh & neighbourhood",
+        "level": {
+          "type": "range",
+          "min": 3.1,
+          "max": 4.5,
+          "display": "3.1–4.5 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over southeast Uttar Pradesh & neighbourhood between 3.1 & 4.5 km above mean sea level persists."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "Malaysia and neighbourhood and",
+        "level": {
+          "type": "upto",
+          "max": 5.8,
+          "display": "upto 5.8 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over Malaysia and neighbourhood and extending upto 5.8 km above mean sea level persists. It is very likely to move west-northwestwards and emerge into Malacca Strait and adjoining south Andaman Sea during next 24 hours."
       }
     ],
     "other_troughs": [
       {
         "type": "Trough",
         "subtype": "general",
-        "extent": "North Interior Karnataka to south Gujarat",
-        "across": "Madhya Maharashtra",
+        "extent": "Southwest Bay of Bengal to Chhattisgarh",
+        "across": "Westcentral Bay of Bengal, north Coastal Andhra Pradesh, and south Odisha",
         "level": {
           "type": "single",
-          "min": 0.9,
-          "display": "0.9 km above MSL"
+          "min": 1.5,
+          "display": "1.5 km above MSL"
         },
-        "raw_text": "The trough from North Interior Karnataka to south Gujarat across Madhya Maharashtra persists and now seen at 0.9 km above mean sea level."
+        "raw_text": "The trough in easterlies from Southwest Bay of Bengal to Chhattisgarh across Westcentral Bay of Bengal, north Coastal Andhra Pradesh, and south Odisha at 1.5 km above mean sea level persists."
       }
     ],
     "suppressed_count": 1,
     "unclassified": [
-      "A fresh Western Disturbance likely to affect western Himalaya region from night of 2nd December."
+      "A fresh Western Disturbance likely to affect Western Himalayan Region from night of 2nd December."
     ],
     "validation": {
-      "warnings_count": 1,
-      "systems_with_warnings": [
-        "Upper Air Cyclonic Circulation"
-      ]
+      "warnings_count": 0,
+      "systems_with_warnings": []
     }
   },
   "mjo": null,
-  "fetched_at": "2026-11-29 07:18 IST"
+  "fetched_at": "2026-11-29 16:39 IST"
 }
