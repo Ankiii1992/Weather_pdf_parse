@@ -1,8 +1,8 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/2a214ba5d6c5d47ec2908f8e8fe61241.pdf",
-  "last_updated": "04:34 PM IST",
-  "slot": "evening",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/df9403a83c364c4b5e712e07823c9eb7.pdf",
+  "last_updated": "08:51 PM IST",
+  "slot": "night",
   "bulletin_date": "2026-11-29",
   "bulletin": {
     "morning": null,
@@ -11,7 +11,7 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The upper air cyclonic circulation over south Punjab & neighbourhood at 3.1 km above mean sea level persists.\nThe trough in easterlies from Southwest Bay of Bengal to Chhattisgarh across Westcentral Bay of Bengal, north Coastal Andhra Pradesh, and south Odisha at 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over Westcentral Bay of Bengal off north Andhra Pradesh coast at 3.1 km above mean sea level persists.\nThe Western Disturbance as a cyclonic circulation over North Pakistan & adjoining Jammu at 3.1 km above mean sea level persists.\nThe upper air cyclonic circulation over southeast Uttar Pradesh & neighbourhood between 3.1 & 4.5 km above mean sea level persists.\nThe upper air cyclonic circulation over Malaysia and neighbourhood and extending upto 5.8 km above mean sea level persists. It is very likely to move west-northwestwards and emerge into Malacca Strait and adjoining south Andaman Sea during next 24 hours.\nA fresh Western Disturbance likely to affect Western Himalayan Region from night of 2nd December.",
+  "met_analysis": "The upper air cyclonic circulation over south Punjab & neighbourhood upto 3.1 km above mean sea level persists.\nThe trough in easterlies from Southwest Bay of Bengal to Chhattisgarh across Westcentral Bay of Bengal, north Coastal Andhra Pradesh, and south Odisha at 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over Westcentral Bay of Bengal off north Andhra Pradesh coast at 3.1 km above mean sea level persists.\nThe Western Disturbance as a cyclonic circulation over North Pakistan & adjoining Jammu at 3.1 km above mean sea level persists.\nThe upper air cyclonic circulation over southeast Uttar Pradesh & neighbourhood between 3.1 & 4.5 km above mean sea level persists.\nAn upper air cyclonic circulation lies over east Bangladesh & neighbourhood at 3.1 km above mean sea level.\nThe upper air cyclonic circulation over Malaysia and neighbourhood and extending upto 5.8 km above mean sea level persists. It is very likely to move west-northwestwards and emerge into Malacca Strait and adjoining south Andaman Sea during next 24 hours.\nA fresh Western Disturbance likely to affect Western Himalayan Region from night of 2nd December.",
   "systems": {
     "priority": [
       {
@@ -31,11 +31,11 @@
         "type": "Upper Air Cyclonic Circulation",
         "location": "south Punjab & neighbourhood",
         "level": {
-          "type": "single",
-          "min": 3.1,
-          "display": "3.1 km above MSL"
+          "type": "upto",
+          "max": 3.1,
+          "display": "upto 3.1 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over south Punjab & neighbourhood at 3.1 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over south Punjab & neighbourhood upto 3.1 km above mean sea level persists."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
@@ -57,6 +57,16 @@
           "display": "3.1–4.5 km above MSL"
         },
         "raw_text": "The upper air cyclonic circulation over southeast Uttar Pradesh & neighbourhood between 3.1 & 4.5 km above mean sea level persists."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "east Bangladesh & neighbourhood",
+        "level": {
+          "type": "single",
+          "min": 3.1,
+          "display": "3.1 km above MSL"
+        },
+        "raw_text": "An upper air cyclonic circulation lies over east Bangladesh & neighbourhood at 3.1 km above mean sea level."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
@@ -93,5 +103,5 @@
     }
   },
   "mjo": null,
-  "fetched_at": "2026-11-29 16:39 IST"
+  "fetched_at": "2026-11-30 01:09 IST"
 }
