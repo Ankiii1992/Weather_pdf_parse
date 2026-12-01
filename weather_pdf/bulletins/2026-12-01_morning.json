@@ -1,0 +1,98 @@
+{
+  "success": true,
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/ba31457f44db65b597d5c137722ed006.pdf",
+  "last_updated": "09:10 AM IST",
+  "slot": "morning",
+  "bulletin_date": "2026-12-01",
+  "bulletin": {
+    "morning": null,
+    "midday": null,
+    "evening": null,
+    "night": null
+  },
+  "nlm_coords": null,
+  "met_analysis": "The trough in easterlies now runs from Gulf of Mannar to Coastal Andhra Pradesh across coastal areas of Tamil Nadu at 3.1 km above mean sea level.\nAn upper air cyclonic circulation lies over Southeast Arabian sea & adjoining southern parts of Lakshadweep at 1.5 km above mean sea level.\nAn upper air cyclonic circulation lies over central parts of Assam and extends upto 3.1 km above mean sea level.\nA trough runs from southeast Rajasthan to cyclonic circulation over central parts of Assam across north Madhya Pradesh, south Uttar Pradesh, Bihar and northern parts of Gangetic West Bengal at 1.5 km above mean sea level.\nThe upper air cyclonic circulation over East Uttar Pradesh & neighbourhood at 1.5 km above mean sea level merged with the above trough.\nA fresh Western Disturbance likely to affect Western Himalayan Region from night of 2nd December.\nThe upper air cyclonic circulation over South Odisha & neighbourhoodat 3.1 km above mean sea level has become less marked.\nThe Western Disturbance as a trough in middle tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 75°E to north of Lat. 32°N has moved away in northeastwards direction.",
+  "systems": {
+    "priority": [
+      {
+        "type": "Western Disturbance",
+        "raw_text": "The Western Disturbance as a trough in middle tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 75°E to north of Lat. 32°N has moved away in northeastwards direction.",
+        "form": "trough_in_westerlies",
+        "axis": "along Long. 75°E to north of Lat. 32°N",
+        "level": {
+          "type": "single",
+          "min": 5.8,
+          "display": "5.8 km above MSL"
+        }
+      }
+    ],
+    "uac": [
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "Southeast Arabian sea & adjoining southern parts of Lakshadweep",
+        "level": {
+          "type": "single",
+          "min": 1.5,
+          "display": "1.5 km above MSL"
+        },
+        "raw_text": "An upper air cyclonic circulation lies over Southeast Arabian sea & adjoining southern parts of Lakshadweep at 1.5 km above mean sea level."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "central parts of Assam",
+        "level": {
+          "type": "upto",
+          "max": 3.1,
+          "display": "upto 3.1 km above MSL"
+        },
+        "raw_text": "An upper air cyclonic circulation lies over central parts of Assam and extends upto 3.1 km above mean sea level."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "East Uttar Pradesh & neighbourhood",
+        "level": {
+          "type": "single",
+          "min": 1.5,
+          "display": "1.5 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over East Uttar Pradesh & neighbourhood at 1.5 km above mean sea level merged with the above trough."
+      }
+    ],
+    "other_troughs": [
+      {
+        "type": "Trough",
+        "subtype": "general",
+        "extent": "Gulf of Mannar to Coastal Andhra Pradesh",
+        "across": "coastal areas of Tamil Nadu",
+        "level": {
+          "type": "single",
+          "min": 3.1,
+          "display": "3.1 km above MSL"
+        },
+        "raw_text": "The trough in easterlies now runs from Gulf of Mannar to Coastal Andhra Pradesh across coastal areas of Tamil Nadu at 3.1 km above mean sea level."
+      },
+      {
+        "type": "Trough",
+        "subtype": "general",
+        "extent": "southeast Rajasthan to central parts of Assam",
+        "across": "north Madhya Pradesh, south Uttar Pradesh, Bihar and northern parts of Gangetic West Bengal",
+        "level": {
+          "type": "single",
+          "min": 1.5,
+          "display": "1.5 km above MSL"
+        },
+        "raw_text": "A trough runs from southeast Rajasthan to cyclonic circulation over central parts of Assam across north Madhya Pradesh, south Uttar Pradesh, Bihar and northern parts of Gangetic West Bengal at 1.5 km above mean sea level."
+      }
+    ],
+    "suppressed_count": 2,
+    "unclassified": [
+      "A fresh Western Disturbance likely to affect Western Himalayan Region from night of 2nd December."
+    ],
+    "validation": {
+      "warnings_count": 0,
+      "systems_with_warnings": []
+    }
+  },
+  "mjo": null,
+  "fetched_at": "2026-12-01 10:48 IST"
+}
