@@ -1,9 +1,9 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/884c597db8a0b2bf1273753394fb3852.pdf",
-  "last_updated": "08:48 PM IST",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/e59e3fa4dfbf3ab350391119738834a2.pdf",
+  "last_updated": "08:45 PM IST",
   "slot": "night",
-  "bulletin_date": "2026-12-01",
+  "bulletin_date": "2026-12-02",
   "bulletin": {
     "morning": null,
     "midday": null,
@@ -11,72 +11,69 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Low Pressure Area over south Andaman Sea & neighbourhood now lies over southeast Bay of Bengal & adjoining south Andaman Sea at 1730 hrs IST of today, the 01st December, 2026. The associated cyclonic circulation extends upto 5.8 km above mean sea level. It is likely to move west-northwestwards during the next 3 days.\nThe trough in easterlies from Gulf of Mannar to Coastal Andhra Pradesh across coastal areas of Tamil Nadu at 3.1 km above mean sea level persists.\nThe upper air cyclonic circulation over Southeast Arabian sea & adjoining southern parts of Lakshadweep at 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over Southeast Rajasthan & neighbourhoodat 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over central parts of Assam at 3.1 km above mean sea level persists.\nA fresh Western Disturbance likely to affect Western Himalayan Region from night of 2nd December.",
+  "met_analysis": "The Low Pressure Area over Southeast Bay of Bengal and adjoining Andaman & Nicobar Islands lies over Southeast Bay of Bengal & neighbourhood at 1730 hrs IST of today, the 02nd December, 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during the next 2 days.\nThe upper air cyclonic circulation over Gulf of Mannar & neighbourhoodat 1.5 km above mean sea level persists.\nThe Western Disturbance as a cyclonic circulation over southwest Himachal Pradesh & neighbourhood with\na trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 70°E to the north of Lat. 30°N persists.\nThe upper air cyclonic circulation over Southwest Rajasthan & neighbourhood persists and now seen between 1.5 & 3.1 km above mean sea level.",
   "systems": {
     "priority": [
       {
         "type": "Low Pressure Area",
         "status": "active",
-        "location": "southeast Bay of Bengal & adjoining south Andaman Sea",
-        "movement": "west-northwestwards",
-        "raw_text": "The Low Pressure Area over south Andaman Sea & neighbourhood now lies over southeast Bay of Bengal & adjoining south Andaman Sea at 1730 hrs IST of today, the 01st December, 2026. The associated cyclonic circulation extends upto 5.8 km above mean sea level. It is likely to move west-northwestwards during the next 3 days."
+        "location": "Southeast Bay of Bengal & neighbourhood",
+        "raw_text": "The Low Pressure Area over Southeast Bay of Bengal and adjoining Andaman & Nicobar Islands lies over Southeast Bay of Bengal & neighbourhood at 1730 hrs IST of today, the 02nd December, 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during the next 2 days."
+      },
+      {
+        "type": "Western Disturbance",
+        "raw_text": "The Western Disturbance as a cyclonic circulation over southwest Himachal Pradesh & neighbourhood with",
+        "form": "cyclonic_circulation",
+        "_warnings": [
+          "Western Disturbance missing level"
+        ]
       }
     ],
     "uac": [
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "Southeast Arabian sea & adjoining southern parts of Lakshadweep",
+        "location": "Gulf of Mannar & neighbourhood",
         "level": {
           "type": "single",
           "min": 1.5,
           "display": "1.5 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over Southeast Arabian sea & adjoining southern parts of Lakshadweep at 1.5 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over Gulf of Mannar & neighbourhoodat 1.5 km above mean sea level persists."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "Southeast Rajasthan & neighbourhood",
+        "location": "Southwest Rajasthan & neighbourhood",
         "level": {
-          "type": "single",
+          "type": "range",
           "min": 1.5,
-          "display": "1.5 km above MSL"
+          "max": 3.1,
+          "display": "1.5–3.1 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over Southeast Rajasthan & neighbourhoodat 1.5 km above mean sea level persists."
-      },
-      {
-        "type": "Upper Air Cyclonic Circulation",
-        "location": "central parts of Assam",
-        "level": {
-          "type": "single",
-          "min": 3.1,
-          "display": "3.1 km above MSL"
-        },
-        "raw_text": "The upper air cyclonic circulation over central parts of Assam at 3.1 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over Southwest Rajasthan & neighbourhood persists and now seen between 1.5 & 3.1 km above mean sea level."
       }
     ],
     "other_troughs": [
       {
         "type": "Trough",
-        "subtype": "general",
-        "extent": "Gulf of Mannar to Coastal Andhra Pradesh",
-        "across": "coastal areas of Tamil Nadu",
+        "subtype": "westerlies",
+        "extent": "along Long. 70°E to the north of Lat. 30°N",
         "level": {
           "type": "single",
-          "min": 3.1,
-          "display": "3.1 km above MSL"
+          "min": 5.8,
+          "display": "5.8 km above MSL"
         },
-        "raw_text": "The trough in easterlies from Gulf of Mannar to Coastal Andhra Pradesh across coastal areas of Tamil Nadu at 3.1 km above mean sea level persists."
+        "raw_text": "a trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 70°E to the north of Lat. 30°N persists."
       }
     ],
-    "suppressed_count": 1,
-    "unclassified": [
-      "A fresh Western Disturbance likely to affect Western Himalayan Region from night of 2nd December."
-    ],
+    "suppressed_count": 0,
+    "unclassified": [],
     "validation": {
-      "warnings_count": 0,
-      "systems_with_warnings": []
+      "warnings_count": 1,
+      "systems_with_warnings": [
+        "Western Disturbance"
+      ]
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-02 06:09 IST"
+  "fetched_at": "2026-12-03 06:43 IST"
 }
