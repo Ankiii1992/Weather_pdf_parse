@@ -1,9 +1,9 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/e59e3fa4dfbf3ab350391119738834a2.pdf",
-  "last_updated": "08:45 PM IST",
-  "slot": "night",
-  "bulletin_date": "2026-12-02",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/3f71d6dfd3a8dcd21bca2f49793d1b55.pdf",
+  "last_updated": "08:22 AM IST",
+  "slot": "morning",
+  "bulletin_date": "2026-12-04",
   "bulletin": {
     "morning": null,
     "midday": null,
@@ -11,22 +11,25 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Low Pressure Area over Southeast Bay of Bengal and adjoining Andaman & Nicobar Islands lies over Southeast Bay of Bengal & neighbourhood at 1730 hrs IST of today, the 02nd December, 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during the next 2 days.\nThe upper air cyclonic circulation over Gulf of Mannar & neighbourhoodat 1.5 km above mean sea level persists.\nThe Western Disturbance as a cyclonic circulation over southwest Himachal Pradesh & neighbourhood with\na trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 70°E to the north of Lat. 30°N persists.\nThe upper air cyclonic circulation over Southwest Rajasthan & neighbourhood persists and now seen between 1.5 & 3.1 km above mean sea level.",
+  "met_analysis": "The Low Pressure Area over East Equatorial Indian Ocean & adjoining central parts of South Bay of Bengal persisted over the same region at 0530 hrs IST of today, the 04th December 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during next 2-3 days.\nThe upper air cyclonic circulation over Gulf of Mannar & neighbourhoodat 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over East Bangladesh & neighbourhood persists and now seen at 1.5 km above mean level.\nThe Western Disturbance as a trough in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 68°E to the north of Lat. 30°N.\nThe upper air cyclonic circulation over Southwest Rajasthan & neighbourhood at 0.9 km above mean sea level persists.\nThe upper air cyclonic circulation over East Bihar & neighbourhoodbetween 1.5 & 3.1 km above mean sea level has become less marked.",
   "systems": {
     "priority": [
       {
         "type": "Low Pressure Area",
         "status": "active",
-        "location": "Southeast Bay of Bengal & neighbourhood",
-        "raw_text": "The Low Pressure Area over Southeast Bay of Bengal and adjoining Andaman & Nicobar Islands lies over Southeast Bay of Bengal & neighbourhood at 1730 hrs IST of today, the 02nd December, 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during the next 2 days."
+        "location": "East Equatorial Indian Ocean & adjoining central parts of South Bay of Bengal persisted over the same region",
+        "raw_text": "The Low Pressure Area over East Equatorial Indian Ocean & adjoining central parts of South Bay of Bengal persisted over the same region at 0530 hrs IST of today, the 04th December 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during next 2-3 days."
       },
       {
         "type": "Western Disturbance",
-        "raw_text": "The Western Disturbance as a cyclonic circulation over southwest Himachal Pradesh & neighbourhood with",
-        "form": "cyclonic_circulation",
-        "_warnings": [
-          "Western Disturbance missing level"
-        ]
+        "raw_text": "The Western Disturbance as a trough in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 68°E to the north of Lat. 30°N.",
+        "form": "trough_in_westerlies",
+        "axis": "along Long. 68°E to the north of Lat. 30°N",
+        "level": {
+          "type": "single",
+          "min": 5.8,
+          "display": "5.8 km above MSL"
+        }
       }
     ],
     "uac": [
@@ -42,38 +45,33 @@
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "Southwest Rajasthan & neighbourhood",
-        "level": {
-          "type": "range",
-          "min": 1.5,
-          "max": 3.1,
-          "display": "1.5–3.1 km above MSL"
-        },
-        "raw_text": "The upper air cyclonic circulation over Southwest Rajasthan & neighbourhood persists and now seen between 1.5 & 3.1 km above mean sea level."
-      }
-    ],
-    "other_troughs": [
-      {
-        "type": "Trough",
-        "subtype": "westerlies",
-        "extent": "along Long. 70°E to the north of Lat. 30°N",
+        "location": "East Bangladesh & neighbourhood",
         "level": {
           "type": "single",
-          "min": 5.8,
-          "display": "5.8 km above MSL"
+          "min": 1.5,
+          "display": "1.5 km above MSL"
         },
-        "raw_text": "a trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 70°E to the north of Lat. 30°N persists."
+        "raw_text": "The upper air cyclonic circulation over East Bangladesh & neighbourhood persists and now seen at 1.5 km above mean level."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "Southwest Rajasthan & neighbourhood",
+        "level": {
+          "type": "single",
+          "min": 0.9,
+          "display": "0.9 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over Southwest Rajasthan & neighbourhood at 0.9 km above mean sea level persists."
       }
     ],
-    "suppressed_count": 0,
+    "other_troughs": [],
+    "suppressed_count": 1,
     "unclassified": [],
     "validation": {
-      "warnings_count": 1,
-      "systems_with_warnings": [
-        "Western Disturbance"
-      ]
+      "warnings_count": 0,
+      "systems_with_warnings": []
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-03 06:43 IST"
+  "fetched_at": "2026-12-04 09:12 IST"
 }
