@@ -1,9 +1,9 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/78915a57ca1c0b15232f7978a75b5ae8.pdf",
-  "last_updated": "08:32 PM IST",
-  "slot": "night",
-  "bulletin_date": "2026-12-04",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/3a70e68ecc390bd4ec75bd98ff1c05ea.pdf",
+  "last_updated": "08:18 AM IST",
+  "slot": "morning",
+  "bulletin_date": "2026-12-05",
   "bulletin": {
     "morning": null,
     "midday": null,
@@ -11,20 +11,20 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Low Pressure Area over East Equatorial Indian Ocean & adjoining central parts of South Bay of Bengal persisted over the same region at 1730 hrs IST of today, the 04th December 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during next 2-3 days.\nThe Western Disturbance as a cyclonic circulation over north Pakistan & neighbourhood at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 68°E to the north of Lat. 30°N persists.\nThe upper air cyclonic circulation over East Bangladesh & neighbourhood at 1.5 km above mean level persists.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood at 3.1 km above mean sea level persists.\nA fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026.",
+  "met_analysis": "The Low Pressure Area over East Equatorial Indian Ocean & adjoining central parts of South Bay of Bengal lies over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal at 0530 hrs IST of today, the 05th December 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during next 2-3 days.\nA trough in easterly runs from Southeast Arabian Sea adjoining Comorin Area to coastal Karnataka at 0.9 km above mean sea level.\nThe Western Disturbance as a cyclonic circulation lies over north Pakistan & adjoining Jammu at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 70°E to the north of Lat. 30°N.\nAn upper air cyclonic circulation lies over northwest Rajasthan & nighbourhood at 0.9 km above mean level.\nThe upper air cyclonic circulation over East Bangladesh & neighbourhood at 1.5 km above mean level persists.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood at 3.1 km above mean sea level persists.\nA fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026.",
   "systems": {
     "priority": [
       {
         "type": "Low Pressure Area",
         "status": "active",
-        "location": "East Equatorial Indian Ocean & adjoining central parts of South Bay of Bengal persisted over the same region",
-        "raw_text": "The Low Pressure Area over East Equatorial Indian Ocean & adjoining central parts of South Bay of Bengal persisted over the same region at 1730 hrs IST of today, the 04th December 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during next 2-3 days."
+        "location": "East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal",
+        "raw_text": "The Low Pressure Area over East Equatorial Indian Ocean & adjoining central parts of South Bay of Bengal lies over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal at 0530 hrs IST of today, the 05th December 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during next 2-3 days."
       },
       {
         "type": "Western Disturbance",
-        "raw_text": "The Western Disturbance as a cyclonic circulation over north Pakistan & neighbourhood at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 68°E to the north of Lat. 30°N persists.",
+        "raw_text": "The Western Disturbance as a cyclonic circulation lies over north Pakistan & adjoining Jammu at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 70°E to the north of Lat. 30°N.",
         "form": "cyclonic_circulation",
-        "location": "north Pakistan & neighbourhood",
+        "location": "north Pakistan & adjoining Jammu",
         "level": {
           "type": "single",
           "min": 3.1,
@@ -41,6 +41,16 @@
       }
     ],
     "uac": [
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "northwest Rajasthan & nighbourhood",
+        "level": {
+          "type": "single",
+          "min": 0.9,
+          "display": "0.9 km above MSL"
+        },
+        "raw_text": "An upper air cyclonic circulation lies over northwest Rajasthan & nighbourhood at 0.9 km above mean level."
+      },
       {
         "type": "Upper Air Cyclonic Circulation",
         "location": "East Bangladesh & neighbourhood",
@@ -62,7 +72,19 @@
         "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood at 3.1 km above mean sea level persists."
       }
     ],
-    "other_troughs": [],
+    "other_troughs": [
+      {
+        "type": "Trough",
+        "subtype": "general",
+        "extent": "Southeast Arabian Sea adjoining Comorin Area to coastal Karnataka",
+        "level": {
+          "type": "single",
+          "min": 0.9,
+          "display": "0.9 km above MSL"
+        },
+        "raw_text": "A trough in easterly runs from Southeast Arabian Sea adjoining Comorin Area to coastal Karnataka at 0.9 km above mean sea level."
+      }
+    ],
     "suppressed_count": 1,
     "unclassified": [
       "A fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026."
@@ -73,5 +95,5 @@
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-05 03:48 IST"
+  "fetched_at": "2026-12-05 10:23 IST"
 }
