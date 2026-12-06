@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/211890a88d84086a8bface05d0720ade.pdf",
+  "last_updated": "08:42 PM IST",
+  "slot": "night",
+  "bulletin_date": "2026-12-06",
+  "bulletin": {
+    "morning": null,
+    "midday": null,
+    "evening": null,
+    "night": null
+  },
+  "nlm_coords": null,
+  "met_analysis": "The Well Marked Low Pressure Area over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal persisted over the same region at 1730 hrs IST of today, the 06th December 2026. The associated cyclonic circulation extending upto 7.6 km above mean sea level. It is likely to move nearly westwards and intensify into\na Depression over the same region on 7th December. Thereafter, it is very likely to continue to move further westwards across Equatorial Indian Ocean and adjoining Comorin Area & Southeast Arabian Sea during subsequent 2-3 days.\nThe Western Disturbance as a cyclonic circulation over northwest Himachal Pradesh & neighbourhood at 3.1 km above mean sea level with the trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 74°E to the north of Lat. 32°N.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood extending upto 4.5 km above mean sea level persists.\nThe upper air cyclonic circulation over interior Tamil Nadu & neighbourhood at 3.1 km above mean sea level persists.\nA fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026.\nThe upper air cyclonic circulation over Haryana & neighbourhood at 0.9 km above mean sea level has become less marked.\nThe upper air cyclonic circulation over Sub-Himalayan West Bengal & Sikkim and adjoining Bihar at 1.5 km above mean sea level has become less marked.\nThe trough from Gulf of Mannar to Lakshadweep at 0.9 km above mean sea level has become less marked.",
+  "systems": {
+    "priority": [
+      {
+        "type": "Depression",
+        "status": "active",
+        "location": "the same region on 7th December. Thereafter, it is very likely to continue to move further westwards across Equatorial Indian Ocean and adjoining Comorin Area & Southeast Arabian Sea during subsequent 2-3 days",
+        "raw_text": "a Depression over the same region on 7th December. Thereafter, it is very likely to continue to move further westwards across Equatorial Indian Ocean and adjoining Comorin Area & Southeast Arabian Sea during subsequent 2-3 days."
+      },
+      {
+        "type": "Low Pressure Area",
+        "status": "active",
+        "location": "East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal persisted over the same region",
+        "raw_text": "The Well Marked Low Pressure Area over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal persisted over the same region at 1730 hrs IST of today, the 06th December 2026. The associated cyclonic circulation extending upto 7.6 km above mean sea level. It is likely to move nearly westwards and intensify into"
+      },
+      {
+        "type": "Western Disturbance",
+        "raw_text": "The Western Disturbance as a cyclonic circulation over northwest Himachal Pradesh & neighbourhood at 3.1 km above mean sea level with the trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 74°E to the north of Lat. 32°N.",
+        "form": "cyclonic_circulation",
+        "location": "northwest Himachal Pradesh & neighbourhood",
+        "level": {
+          "type": "single",
+          "min": 3.1,
+          "display": "3.1 km above MSL"
+        },
+        "trough_aloft": {
+          "axis": "Long",
+          "level": {
+            "type": "single",
+            "min": 5.8,
+            "display": "5.8 km above MSL"
+          }
+        }
+      }
+    ],
+    "uac": [
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "northeast Assam & neighbourhood",
+        "level": {
+          "type": "upto",
+          "max": 4.5,
+          "display": "upto 4.5 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood extending upto 4.5 km above mean sea level persists."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "interior Tamil Nadu & neighbourhood",
+        "level": {
+          "type": "single",
+          "min": 3.1,
+          "display": "3.1 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over interior Tamil Nadu & neighbourhood at 3.1 km above mean sea level persists."
+      }
+    ],
+    "other_troughs": [],
+    "suppressed_count": 4,
+    "unclassified": [
+      "A fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026."
+    ],
+    "validation": {
+      "warnings_count": 0,
+      "systems_with_warnings": []
+    }
+  },
+  "mjo": null,
+  "fetched_at": "2026-12-07 03:40 IST"
+}
