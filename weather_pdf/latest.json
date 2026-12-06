@@ -1,9 +1,9 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/8cdc6d9673ea8d8fc75b60c14063b544.pdf",
-  "last_updated": "08:45 PM IST",
-  "slot": "night",
-  "bulletin_date": "2026-12-05",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/4391c61178b85afedf6563b78f19cf9a.pdf",
+  "last_updated": "08:32 AM IST",
+  "slot": "morning",
+  "bulletin_date": "2026-12-06",
   "bulletin": {
     "morning": null,
     "midday": null,
@@ -11,20 +11,14 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Low Pressure Area over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal persisted over the same region at 1730 hrs IST of today, the 05th December 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during next 2-3 days.\nAn upper air cyclonic circulation lies over south Keralam & neighbourhood at 0.9 km above mean sea level.\nThe Western Disturbance as a cyclonic circulation over Punjab and adjoining north Pakistan at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 70°E to the north of Lat. 30°N persists.\nThe upper air cyclonic circulation over northwest Rajasthan & neighbourhood at 0.9 km above mean sea level persists.\nThe upper air cyclonic circulation over East Bangladesh & neighbourhood at 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood at 3.1 km above mean sea level persists.\nThe upper air cyclonic circulation over West central Bay of Bengal adjoining Coastal Andhra Pradesh at 3.1 km above mean sea level persists.\nA fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026.\nThe trough in easterly from Southeast Arabian Sea adjoining Comorin Area to coastal Karnataka at 0.9 km above mean sea level has become less marked.",
+  "met_analysis": "The upper air cyclonic circulation over south Keralam & neighbourhood at 0.9 km above mean sea level persists.\nThe Western Disturbance as a cyclonic circulation over Punjab and adjoining north Pakistan lies over northwest Himachal Pradesh & neighbourhood at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level runs roughly along Long. 72°E to the north of Lat. 32°N.\nThe upper air cyclonic circulation over northwest Rajasthan & neighbourhood at 0.9 km above mean sea level persists.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood persists and now lies between 1.5 & 3.1 km above mean sea level.\nThe upper air cyclonic circulation over West central Bay of Bengal adjoining Coastal Andhra Pradesh lies over south Coastal Andhra Pradeshat 3.1 km above mean sea level.\nA fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026.\nThe upper air cyclonic circulation over East Bangladesh & neighbourhood at 1.5 km above mean sea level has become less marked.",
   "systems": {
     "priority": [
       {
-        "type": "Low Pressure Area",
-        "status": "active",
-        "location": "East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal persisted over the same region",
-        "raw_text": "The Low Pressure Area over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal persisted over the same region at 1730 hrs IST of today, the 05th December 2026. The associated cyclonic circulation extending upto 5.8 km above mean sea level. It is likely to move nearly westwards during next 2-3 days."
-      },
-      {
         "type": "Western Disturbance",
-        "raw_text": "The Western Disturbance as a cyclonic circulation over Punjab and adjoining north Pakistan at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 70°E to the north of Lat. 30°N persists.",
+        "raw_text": "The Western Disturbance as a cyclonic circulation over Punjab and adjoining north Pakistan lies over northwest Himachal Pradesh & neighbourhood at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level runs roughly along Long. 72°E to the north of Lat. 32°N.",
         "form": "cyclonic_circulation",
-        "location": "Punjab and adjoining north Pakistan",
+        "location": "northwest Himachal Pradesh & neighbourhood",
         "level": {
           "type": "single",
           "min": 3.1,
@@ -49,7 +43,7 @@
           "min": 0.9,
           "display": "0.9 km above MSL"
         },
-        "raw_text": "An upper air cyclonic circulation lies over south Keralam & neighbourhood at 0.9 km above mean sea level."
+        "raw_text": "The upper air cyclonic circulation over south Keralam & neighbourhood at 0.9 km above mean sea level persists."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
@@ -63,33 +57,24 @@
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "East Bangladesh & neighbourhood",
-        "level": {
-          "type": "single",
-          "min": 1.5,
-          "display": "1.5 km above MSL"
-        },
-        "raw_text": "The upper air cyclonic circulation over East Bangladesh & neighbourhood at 1.5 km above mean sea level persists."
-      },
-      {
-        "type": "Upper Air Cyclonic Circulation",
         "location": "northeast Assam & neighbourhood",
         "level": {
-          "type": "single",
-          "min": 3.1,
-          "display": "3.1 km above MSL"
+          "type": "range",
+          "min": 1.5,
+          "max": 3.1,
+          "display": "1.5–3.1 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood at 3.1 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood persists and now lies between 1.5 & 3.1 km above mean sea level."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "West central Bay of Bengal adjoining Coastal Andhra Pradesh",
+        "location": "south Coastal Andhra Pradesh",
         "level": {
           "type": "single",
           "min": 3.1,
           "display": "3.1 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over West central Bay of Bengal adjoining Coastal Andhra Pradesh at 3.1 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over West central Bay of Bengal adjoining Coastal Andhra Pradesh lies over south Coastal Andhra Pradeshat 3.1 km above mean sea level."
       }
     ],
     "other_troughs": [],
@@ -103,5 +88,5 @@
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-06 03:36 IST"
+  "fetched_at": "2026-12-06 09:59 IST"
 }
