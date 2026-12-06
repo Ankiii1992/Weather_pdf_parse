@@ -1,0 +1,92 @@
+{
+  "success": true,
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/4391c61178b85afedf6563b78f19cf9a.pdf",
+  "last_updated": "08:32 AM IST",
+  "slot": "morning",
+  "bulletin_date": "2026-12-06",
+  "bulletin": {
+    "morning": null,
+    "midday": null,
+    "evening": null,
+    "night": null
+  },
+  "nlm_coords": null,
+  "met_analysis": "The upper air cyclonic circulation over south Keralam & neighbourhood at 0.9 km above mean sea level persists.\nThe Western Disturbance as a cyclonic circulation over Punjab and adjoining north Pakistan lies over northwest Himachal Pradesh & neighbourhood at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level runs roughly along Long. 72°E to the north of Lat. 32°N.\nThe upper air cyclonic circulation over northwest Rajasthan & neighbourhood at 0.9 km above mean sea level persists.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood persists and now lies between 1.5 & 3.1 km above mean sea level.\nThe upper air cyclonic circulation over West central Bay of Bengal adjoining Coastal Andhra Pradesh lies over south Coastal Andhra Pradeshat 3.1 km above mean sea level.\nA fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026.\nThe upper air cyclonic circulation over East Bangladesh & neighbourhood at 1.5 km above mean sea level has become less marked.",
+  "systems": {
+    "priority": [
+      {
+        "type": "Western Disturbance",
+        "raw_text": "The Western Disturbance as a cyclonic circulation over Punjab and adjoining north Pakistan lies over northwest Himachal Pradesh & neighbourhood at 3.1 km above mean sea level with a trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level runs roughly along Long. 72°E to the north of Lat. 32°N.",
+        "form": "cyclonic_circulation",
+        "location": "northwest Himachal Pradesh & neighbourhood",
+        "level": {
+          "type": "single",
+          "min": 3.1,
+          "display": "3.1 km above MSL"
+        },
+        "trough_aloft": {
+          "axis": "Long",
+          "level": {
+            "type": "single",
+            "min": 5.8,
+            "display": "5.8 km above MSL"
+          }
+        }
+      }
+    ],
+    "uac": [
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "south Keralam & neighbourhood",
+        "level": {
+          "type": "single",
+          "min": 0.9,
+          "display": "0.9 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over south Keralam & neighbourhood at 0.9 km above mean sea level persists."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "northwest Rajasthan & neighbourhood",
+        "level": {
+          "type": "single",
+          "min": 0.9,
+          "display": "0.9 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over northwest Rajasthan & neighbourhood at 0.9 km above mean sea level persists."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "northeast Assam & neighbourhood",
+        "level": {
+          "type": "range",
+          "min": 1.5,
+          "max": 3.1,
+          "display": "1.5–3.1 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood persists and now lies between 1.5 & 3.1 km above mean sea level."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "south Coastal Andhra Pradesh",
+        "level": {
+          "type": "single",
+          "min": 3.1,
+          "display": "3.1 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over West central Bay of Bengal adjoining Coastal Andhra Pradesh lies over south Coastal Andhra Pradeshat 3.1 km above mean sea level."
+      }
+    ],
+    "other_troughs": [],
+    "suppressed_count": 2,
+    "unclassified": [
+      "A fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026."
+    ],
+    "validation": {
+      "warnings_count": 0,
+      "systems_with_warnings": []
+    }
+  },
+  "mjo": null,
+  "fetched_at": "2026-12-06 09:59 IST"
+}
