@@ -1,8 +1,8 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/29b93c76f4df435b01564bcde61913f0.pdf",
-  "last_updated": "08:42 AM IST",
-  "slot": "morning",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/a425327a782b9d8d394e94c935f09e48.pdf",
+  "last_updated": "09:02 PM IST",
+  "slot": "night",
   "bulletin_date": "2026-12-07",
   "bulletin": {
     "morning": null,
@@ -11,27 +11,31 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Western Disturbance as a cyclonic circulation over northwest Himachal Pradesh & neighbourhood at 3.1 km above mean sea level with the trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 74°E to the north of Lat. 32°N persists.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood extending upto 4.5 km above mean sea level persists.\nThe upper air cyclonic circulation over interior Tamil Nadu & neighbourhood at 3.1 km above mean sea level persists.\nA fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026.",
+  "met_analysis": "The Depression over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal moved south- southwestwards with the speed of 7 kmph during past 6 hours and lies centered at 1730 hours IST of today, the 07th December, 2026 over the same region, near Latitude 3.9°N and Longitude 82.7°E, about 300 km southeast of Hambantota (Sri Lanka), 460 km southeast of Colombo (Sri Lanka), 740 km southeast of Kanyakumari (Tamil Nadu, India), 810 km southeast of Thiruvananthapuram (Kerala, India), 1020 km east of Male (Maldives) and 1160 km east-southeast of Minicoy (Lakshadweep, India). It is very likely to move west- southwestwards and intensify further into a Deep Depression during next 12 hours. Thereafter, continuing to move west-southwestwards, it is very likely to intensify further into a Cyclonic Storm around 9th December.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood at 0.9 km above mean sea level with a trough aloft between 1.5 & 3.1 km above mean sea level roughly along Long. 92°E to the north of Lat. 22°N persists.\nThe trough from Southeast Arabian Sea off south Kerala to Eastcentral Arabian Sea off Karnataka at 0.9 km above mean sea level persists.\nAn upper air cyclonic circulation lies over South Keralam & neighbourhoodand extends upto 1.5 km above mean sea level.\nA fresh intense Western Disturbance is likely to affect Northwest India from the night of 09th December, 2026. Weather Forecast for next 7 days (upto 1730 hours IST of 13 December) Isolated light rainfall/snowfall likley over Western Himalayn region and Arunachal Pradesh.",
   "systems": {
     "priority": [
       {
-        "type": "Western Disturbance",
-        "raw_text": "The Western Disturbance as a cyclonic circulation over northwest Himachal Pradesh & neighbourhood at 3.1 km above mean sea level with the trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 74°E to the north of Lat. 32°N persists.",
-        "form": "cyclonic_circulation",
-        "location": "northwest Himachal Pradesh & neighbourhood",
-        "level": {
-          "type": "single",
-          "min": 3.1,
-          "display": "3.1 km above MSL"
+        "type": "Depression",
+        "status": "active",
+        "location": "the same region",
+        "coords": {
+          "lat": 3.9,
+          "lon": 82.7
         },
-        "trough_aloft": {
-          "axis": "Long",
-          "level": {
-            "type": "single",
-            "min": 5.8,
-            "display": "5.8 km above MSL"
+        "distance_from": [
+          {
+            "place": "Hambantota (Sri Lanka",
+            "distance_km": 300,
+            "direction": "southeast"
+          },
+          {
+            "place": "Colombo (Sri Lanka",
+            "distance_km": 460,
+            "direction": "southeast"
           }
-        }
+        ],
+        "movement": "west-southwestwards",
+        "raw_text": "The Depression over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal moved south- southwestwards with the speed of 7 kmph during past 6 hours and lies centered at 1730 hours IST of today, the 07th December, 2026 over the same region, near Latitude 3.9°N and Longitude 82.7°E, about 300 km southeast of Hambantota (Sri Lanka), 460 km southeast of Colombo (Sri Lanka), 740 km southeast of Kanyakumari (Tamil Nadu, India), 810 km southeast of Thiruvananthapuram (Kerala, India), 1020 km east of Male (Maldives) and 1160 km east-southeast of Minicoy (Lakshadweep, India). It is very likely to move west- southwestwards and intensify further into a Deep Depression during next 12 hours. Thereafter, continuing to move west-southwestwards, it is very likely to intensify further into a Cyclonic Storm around 9th December."
       }
     ],
     "uac": [
@@ -39,27 +43,40 @@
         "type": "Upper Air Cyclonic Circulation",
         "location": "northeast Assam & neighbourhood",
         "level": {
-          "type": "upto",
-          "max": 4.5,
-          "display": "upto 4.5 km above MSL"
+          "type": "range",
+          "min": 1.5,
+          "max": 3.1,
+          "display": "1.5–3.1 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood extending upto 4.5 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood at 0.9 km above mean sea level with a trough aloft between 1.5 & 3.1 km above mean sea level roughly along Long. 92°E to the north of Lat. 22°N persists."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "interior Tamil Nadu & neighbourhood",
+        "location": "South Keralam & neighbourhood",
         "level": {
-          "type": "single",
-          "min": 3.1,
-          "display": "3.1 km above MSL"
+          "type": "upto",
+          "max": 1.5,
+          "display": "upto 1.5 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over interior Tamil Nadu & neighbourhood at 3.1 km above mean sea level persists."
+        "raw_text": "An upper air cyclonic circulation lies over South Keralam & neighbourhoodand extends upto 1.5 km above mean sea level."
       }
     ],
-    "other_troughs": [],
+    "other_troughs": [
+      {
+        "type": "Trough",
+        "subtype": "general",
+        "extent": "Southeast Arabian Sea off south Kerala to Eastcentral Arabian Sea off Karnataka",
+        "level": {
+          "type": "single",
+          "min": 0.9,
+          "display": "0.9 km above MSL"
+        },
+        "raw_text": "The trough from Southeast Arabian Sea off south Kerala to Eastcentral Arabian Sea off Karnataka at 0.9 km above mean sea level persists."
+      }
+    ],
     "suppressed_count": 1,
     "unclassified": [
-      "A fresh intense Western Disturbance is likely to affect Northwest India from 10th December, 2026."
+      "A fresh intense Western Disturbance is likely to affect Northwest India from the night of 09th December, 2026. Weather Forecast for next 7 days (upto 1730 hours IST of 13 December) Isolated light rainfall/snowfall likley over Western Himalayn region and Arunachal Pradesh."
     ],
     "validation": {
       "warnings_count": 0,
@@ -67,5 +84,5 @@
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-07 10:20 IST"
+  "fetched_at": "2026-12-07 23:13 IST"
 }
