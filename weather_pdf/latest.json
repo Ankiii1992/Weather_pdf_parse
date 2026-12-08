@@ -1,8 +1,8 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/a086f5bf926c29d92e6d51d459c2a9f8.pdf",
-  "last_updated": "08:50 AM IST",
-  "slot": "morning",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/9f0404ca6fe2da22918d306ed22f340f.pdf",
+  "last_updated": "08:37 PM IST",
+  "slot": "night",
   "bulletin_date": "2026-12-08",
   "bulletin": {
     "morning": null,
@@ -11,31 +11,31 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Depression over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal moved southwestwards with the speed of 08 kmph during past 6 hours, intensified into a Deep Depression and lies centered at 0530 hours IST of today, the 08th December, 2026 over the same region, near Latitude 3.5°N and Longitude 82.2°E, about 310 km south southeast of Hambantota (Sri Lanka), 460 km southeast of Colombo (Sri Lanka), 730 km southeast of Kanyakumari (Tamil Nadu, India), 800 km southeast of Thiruvananthapuram (Kerala, India), 970 km east of Male (Maldives) and 1130 km east-southeast of Minicoy (Lakshadweep, India). It is very likely to move west-southwestwards and intensify further into a Cyclonic Storm tomorrow, the 9th December.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood at 0.9 km above mean sea level with a trough aloft between 1.5 & 3.1 km above mean sea level now runs roughly along Long. 95°E to the north of Lat. 24°N.\nThe trough from Southeast Arabian Sea off south Kerala to Eastcentral Arabian Sea off Karnataka at 0.9 km above mean sea level persists.\nThe upper air cyclonic circulation over South Keralam & neighbourhoodextending upto 1.5 km above mean sea level persists.\nA fresh intense Western Disturbance is likely to affect Northwest India from the night of 09th December, 2026. Weather Forecast for next 7 days (upto 0530 hours IST of 14 December) Isolated light rainfall/snowfall likley over Western Himalayn region and Arunachal Pradesh.",
+  "met_analysis": "The Deep Depression over the East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal moved westwards with a speed of 19 kmph during past 6 hours, intensified into a cyclonic Storm Kaani (pronounced as Kaani) and lies centered at 1730 hours IST of today, the 08th December, 2026, over the same region, near Latitude 3.3°Nand Longitude 80.5°E, about 320 km south-southwest of Hambantota (Sri Lanka), 630 km south- southeast of Kanyakumari (Tamil Nadu, India), 710 km southeast of Thiruvananthapuram (Kerala, India), 780 km east of Male (Maldives), 900 km east-southeast of Hanimaadhoo (Maldives) and 1080 km east-southeast of Minicoy (Lakshadweep, India). It is very likely to move west-southwestwards and intensify further into a Severe Cyclonic Storm by evening of 9th December, 2026.\nThe upper air cyclonic circulation over northeast Assam & neighbourhood extending upto 1.5 km above mean sea level with a trough aloft at 3.1 km above mean sea level roughly along Long. 94°E to the north of Lat. 24°N persists.\nThe upper air cyclonic circulation over North Keralam at 1.5 km above mean sea level persists.\nA fresh intense Western Disturbance is likely to affect Northwest India from the night of 09th December, 2026. Weather Forecast for next 7 days (upto 1730 hours IST of 14 December) Isolated light rainfall/snowfall likley over Western Himalayn region and Arunachal Pradesh.",
   "systems": {
     "priority": [
       {
-        "type": "Depression",
+        "type": "Deep Depression",
         "status": "active",
         "location": "the same region",
         "coords": {
-          "lat": 3.5,
-          "lon": 82.2
+          "lat": 3.3,
+          "lon": 80.5
         },
         "distance_from": [
           {
             "place": "Hambantota (Sri Lanka",
-            "distance_km": 310,
-            "direction": "south southeast"
+            "distance_km": 320,
+            "direction": "south-southwest"
           },
           {
-            "place": "Colombo (Sri Lanka",
-            "distance_km": 460,
-            "direction": "southeast"
+            "place": "Male (Maldives",
+            "distance_km": 780,
+            "direction": "east"
           }
         ],
-        "movement": "southwestwards",
-        "raw_text": "The Depression over East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal moved southwestwards with the speed of 08 kmph during past 6 hours, intensified into a Deep Depression and lies centered at 0530 hours IST of today, the 08th December, 2026 over the same region, near Latitude 3.5°N and Longitude 82.2°E, about 310 km south southeast of Hambantota (Sri Lanka), 460 km southeast of Colombo (Sri Lanka), 730 km southeast of Kanyakumari (Tamil Nadu, India), 800 km southeast of Thiruvananthapuram (Kerala, India), 970 km east of Male (Maldives) and 1130 km east-southeast of Minicoy (Lakshadweep, India). It is very likely to move west-southwestwards and intensify further into a Cyclonic Storm tomorrow, the 9th December."
+        "movement": "westwards",
+        "raw_text": "The Deep Depression over the East Equatorial Indian Ocean & adjoining Southwest Bay of Bengal moved westwards with a speed of 19 kmph during past 6 hours, intensified into a cyclonic Storm Kaani (pronounced as Kaani) and lies centered at 1730 hours IST of today, the 08th December, 2026, over the same region, near Latitude 3.3°Nand Longitude 80.5°E, about 320 km south-southwest of Hambantota (Sri Lanka), 630 km south- southeast of Kanyakumari (Tamil Nadu, India), 710 km southeast of Thiruvananthapuram (Kerala, India), 780 km east of Male (Maldives), 900 km east-southeast of Hanimaadhoo (Maldives) and 1080 km east-southeast of Minicoy (Lakshadweep, India). It is very likely to move west-southwestwards and intensify further into a Severe Cyclonic Storm by evening of 9th December, 2026."
       }
     ],
     "uac": [
@@ -43,40 +43,27 @@
         "type": "Upper Air Cyclonic Circulation",
         "location": "northeast Assam & neighbourhood",
         "level": {
-          "type": "range",
-          "min": 1.5,
-          "max": 3.1,
-          "display": "1.5–3.1 km above MSL"
-        },
-        "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood at 0.9 km above mean sea level with a trough aloft between 1.5 & 3.1 km above mean sea level now runs roughly along Long. 95°E to the north of Lat. 24°N."
-      },
-      {
-        "type": "Upper Air Cyclonic Circulation",
-        "location": "South Keralam & neighbourhood",
-        "level": {
           "type": "upto",
           "max": 1.5,
           "display": "upto 1.5 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over South Keralam & neighbourhoodextending upto 1.5 km above mean sea level persists."
-      }
-    ],
-    "other_troughs": [
+        "raw_text": "The upper air cyclonic circulation over northeast Assam & neighbourhood extending upto 1.5 km above mean sea level with a trough aloft at 3.1 km above mean sea level roughly along Long. 94°E to the north of Lat. 24°N persists."
+      },
       {
-        "type": "Trough",
-        "subtype": "general",
-        "extent": "Southeast Arabian Sea off south Kerala to Eastcentral Arabian Sea off Karnataka",
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "North Keralam",
         "level": {
           "type": "single",
-          "min": 0.9,
-          "display": "0.9 km above MSL"
+          "min": 1.5,
+          "display": "1.5 km above MSL"
         },
-        "raw_text": "The trough from Southeast Arabian Sea off south Kerala to Eastcentral Arabian Sea off Karnataka at 0.9 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over North Keralam at 1.5 km above mean sea level persists."
       }
     ],
+    "other_troughs": [],
     "suppressed_count": 1,
     "unclassified": [
-      "A fresh intense Western Disturbance is likely to affect Northwest India from the night of 09th December, 2026. Weather Forecast for next 7 days (upto 0530 hours IST of 14 December) Isolated light rainfall/snowfall likley over Western Himalayn region and Arunachal Pradesh."
+      "A fresh intense Western Disturbance is likely to affect Northwest India from the night of 09th December, 2026. Weather Forecast for next 7 days (upto 1730 hours IST of 14 December) Isolated light rainfall/snowfall likley over Western Himalayn region and Arunachal Pradesh."
     ],
     "validation": {
       "warnings_count": 0,
@@ -84,5 +71,5 @@
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-08 11:23 IST"
+  "fetched_at": "2026-12-08 22:51 IST"
 }
