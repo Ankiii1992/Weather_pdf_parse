@@ -1,9 +1,9 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/092a27a9c0add75916d9dec83e0d2775.pdf",
-  "last_updated": "08:56 PM IST",
-  "slot": "night",
-  "bulletin_date": "2026-12-11",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/0d4b4d187e6a72911bbd6c0168795e34.pdf",
+  "last_updated": "01:25 PM IST",
+  "slot": "midday",
+  "bulletin_date": "2026-12-12",
   "bulletin": {
     "morning": null,
     "midday": null,
@@ -11,42 +11,41 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Cyclonic Storm Kaani (Pronounced as Kaani) over West Equatorial Indian Ocean off west coast of Maldives and adjoining Southeast Arabian Sea moved west-northwestwards with a speed of 8 kmph during past 6 hours, and lies centered at 1730 hours IST of today, the 11th December, 2026 over the same region, near Latitude 2.5°N and Longitude 72.0°E, about 180 km west-northwest of Kadhdhoo (Maldives), 250 km southwest of Male (Maldives), 490 km south-southwest of Hanimaadhoo (Maldives) and 660 km south- southwest of Minicoy (Lakshadweep, India). It is very likely to continue to move west-northwestwards across West Equatorial Indian Ocean & adjoining Southeast Arabian Sea and weaken into a Deep Depression during next 3 hours and into a Depression by morning of tomorrow, the 12th Dec 2026.\nThe Western Disturbance as a cyclonic circulation over Jammu & neighbourhood between 1.5 & 3.1 km above mean sea level persists.\nThe induced upper air cyclonic circulation over south Punjab & neighbourhood now lies over Northwest Uttar Pradesh & adjoining North Haryana at 0.9 km above mean sea level.\nThe upper air cyclonic circulation over south Assam & neighbourhood between 0.9 & 4.5 km above mean sea level persists.\nThe upper air cyclonic circulation over East Rajasthan & adjoining Madhya Pradeshat 0.9 km above mean sea level persists. Weather Outlook for subsequent 3 days Isolated light rainfall/snowfall likley over Jammu-Kashmir-Ladakh-Gilgit-Baltistan-Muzaffarabad and Arunachal Pradesh.",
+  "met_analysis": "The Depression (Remnant of Severe Cyclonic Storm “Kaani”) over West Equatorial Indian Ocean and adjoining Southeast Arabian Sea moved nearly westwards with a speed of 18 kmph during past 6 hours and lies centered at 0830 hours IST of today, the 12th December, 2026 over the same region, near Latitude 2.7°N and Longitude 70.0°E, about 400 km west-northwest of Kadhdhoo (Maldives), 430 km west-southwest of Male (Maldives), 570 km south-southwest of Hanimaadhoo (Maldives) and 710 km south-southwest of Minicoy (Lakshadweep, India). It is very likely to move nearly westwards across West Equatorial Indian Ocean & adjoining Southeast Arabian Sea and weaken into a well marked low pressure area by evening of today, the 12th December 2026.\nThe Western Disturbance as a cyclonic circulation over Jammu & neighbourhood now lies over north Punjab & neighbourhood between 3.1 & 4.5 km above mean sea level.\nThe induced upper air cyclonic circulation over Northwest Uttar Pradesh & adjoining North Haryana persists and extends upto 1.5 km above mean sea level.\nThe upper air cyclonic circulation over central Assam & neighbourhood between 0.9 & 4.5 km above mean sea level persists.\nAn upper air cyclonic circulation lies over East Equatorial Indian Ocean & adjoining West Equatorial Indian Ocean (South of Sri Lanka & East of Maldives) between 1.5 & 3.1 km above mean sea level.\nA feeble Western Disturbance likely to affect western Himalayan region from 16th December, followed by another Western Disturbance from 18th December 2026. Weather Outlook for subsequent 3 days Isolated light rainfall/snowfall likley over Jammu-Kashmir-Ladakh-Gilgit-Baltistan-Muzaffarabad and Arunachal Pradesh.",
   "systems": {
     "priority": [
       {
-        "type": "Cyclonic Storm",
+        "type": "Depression",
         "status": "active",
         "location": "the same region",
         "coords": {
-          "lat": 2.5,
-          "lon": 72.0
+          "lat": 2.7,
+          "lon": 70.0
         },
         "distance_from": [
           {
             "place": "Kadhdhoo (Maldives",
-            "distance_km": 180,
+            "distance_km": 400,
             "direction": "west-northwest"
           },
           {
             "place": "Male (Maldives",
-            "distance_km": 250,
-            "direction": "southwest"
+            "distance_km": 430,
+            "direction": "west-southwest"
           }
         ],
-        "movement": "west-northwestwards",
-        "raw_text": "The Cyclonic Storm Kaani (Pronounced as Kaani) over West Equatorial Indian Ocean off west coast of Maldives and adjoining Southeast Arabian Sea moved west-northwestwards with a speed of 8 kmph during past 6 hours, and lies centered at 1730 hours IST of today, the 11th December, 2026 over the same region, near Latitude 2.5°N and Longitude 72.0°E, about 180 km west-northwest of Kadhdhoo (Maldives), 250 km southwest of Male (Maldives), 490 km south-southwest of Hanimaadhoo (Maldives) and 660 km south- southwest of Minicoy (Lakshadweep, India). It is very likely to continue to move west-northwestwards across West Equatorial Indian Ocean & adjoining Southeast Arabian Sea and weaken into a Deep Depression during next 3 hours and into a Depression by morning of tomorrow, the 12th Dec 2026."
+        "raw_text": "The Depression (Remnant of Severe Cyclonic Storm “Kaani”) over West Equatorial Indian Ocean and adjoining Southeast Arabian Sea moved nearly westwards with a speed of 18 kmph during past 6 hours and lies centered at 0830 hours IST of today, the 12th December, 2026 over the same region, near Latitude 2.7°N and Longitude 70.0°E, about 400 km west-northwest of Kadhdhoo (Maldives), 430 km west-southwest of Male (Maldives), 570 km south-southwest of Hanimaadhoo (Maldives) and 710 km south-southwest of Minicoy (Lakshadweep, India). It is very likely to move nearly westwards across West Equatorial Indian Ocean & adjoining Southeast Arabian Sea and weaken into a well marked low pressure area by evening of today, the 12th December 2026."
       },
       {
         "type": "Western Disturbance",
-        "raw_text": "The Western Disturbance as a cyclonic circulation over Jammu & neighbourhood between 1.5 & 3.1 km above mean sea level persists.",
+        "raw_text": "The Western Disturbance as a cyclonic circulation over Jammu & neighbourhood now lies over north Punjab & neighbourhood between 3.1 & 4.5 km above mean sea level.",
         "form": "cyclonic_circulation",
-        "location": "Jammu & neighbourhood",
+        "location": "north Punjab & neighbourhood",
         "level": {
           "type": "range",
-          "min": 1.5,
-          "max": 3.1,
-          "display": "1.5–3.1 km above MSL"
+          "min": 3.1,
+          "max": 4.5,
+          "display": "3.1–4.5 km above MSL"
         }
       }
     ],
@@ -55,43 +54,46 @@
         "type": "Upper Air Cyclonic Circulation",
         "location": "Northwest Uttar Pradesh & adjoining North Haryana",
         "level": {
-          "type": "single",
-          "min": 0.9,
-          "display": "0.9 km above MSL"
+          "type": "upto",
+          "max": 1.5,
+          "display": "upto 1.5 km above MSL"
         },
         "induced": true,
-        "raw_text": "The induced upper air cyclonic circulation over south Punjab & neighbourhood now lies over Northwest Uttar Pradesh & adjoining North Haryana at 0.9 km above mean sea level."
+        "raw_text": "The induced upper air cyclonic circulation over Northwest Uttar Pradesh & adjoining North Haryana persists and extends upto 1.5 km above mean sea level."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "south Assam & neighbourhood",
+        "location": "central Assam & neighbourhood",
         "level": {
           "type": "range",
           "min": 0.9,
           "max": 4.5,
           "display": "0.9–4.5 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over south Assam & neighbourhood between 0.9 & 4.5 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over central Assam & neighbourhood between 0.9 & 4.5 km above mean sea level persists."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "East Rajasthan & adjoining Madhya Pradesh",
+        "location": "East Equatorial Indian Ocean & adjoining West Equatorial Indian Ocean (South of Sri Lanka & East of Maldives)",
         "level": {
-          "type": "single",
-          "min": 0.9,
-          "display": "0.9 km above MSL"
+          "type": "range",
+          "min": 1.5,
+          "max": 3.1,
+          "display": "1.5–3.1 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over East Rajasthan & adjoining Madhya Pradeshat 0.9 km above mean sea level persists. Weather Outlook for subsequent 3 days Isolated light rainfall/snowfall likley over Jammu-Kashmir-Ladakh-Gilgit-Baltistan-Muzaffarabad and Arunachal Pradesh."
+        "raw_text": "An upper air cyclonic circulation lies over East Equatorial Indian Ocean & adjoining West Equatorial Indian Ocean (South of Sri Lanka & East of Maldives) between 1.5 & 3.1 km above mean sea level."
       }
     ],
     "other_troughs": [],
-    "suppressed_count": 0,
-    "unclassified": [],
+    "suppressed_count": 1,
+    "unclassified": [
+      "A feeble Western Disturbance likely to affect western Himalayan region from 16th December, followed by another Western Disturbance from 18th December 2026. Weather Outlook for subsequent 3 days Isolated light rainfall/snowfall likley over Jammu-Kashmir-Ladakh-Gilgit-Baltistan-Muzaffarabad and Arunachal Pradesh."
+    ],
     "validation": {
       "warnings_count": 0,
       "systems_with_warnings": []
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-12 00:19 IST"
+  "fetched_at": "2026-12-12 16:20 IST"
 }
