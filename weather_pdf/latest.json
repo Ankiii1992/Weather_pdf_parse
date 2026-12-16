@@ -1,9 +1,9 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/65ffefaa26cef57f9b93e0af4ee38c87.pdf",
-  "last_updated": "01:14 PM IST",
-  "slot": "midday",
-  "bulletin_date": "2026-12-14",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/54fb8d7ccaa9560ee89480a0cb9e45c2.pdf",
+  "last_updated": "08:13 AM IST",
+  "slot": "morning",
+  "bulletin_date": "2026-12-16",
   "bulletin": {
     "morning": null,
     "midday": null,
@@ -11,25 +11,14 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Well-Marked Low Pressure Area [Remnant of Severe Cyclonic Storm 'Kaani'] over West Equatorial Indian Ocean & adjoining Southeast Arabian Sea weakened into a Low Pressure area over the same region at 0830 hrs IST of today, the 14th December 2026. The associated cyclonic circulation extends upto 5.8 km above mean sea level.\nThe Western Disturbance as a trough in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 76°E to the north of Lat. 32°N persists.\nThe upper air cyclonic circulation over central Assam & neighbourhood between 0.9 & 1.5 km above mean sea level persists.\nAn upper air cyclonic circulation lies over Mizoram & neighbourhood andextends upto 1.5 km above mean sea level.\nThe upper air cyclonic circulation over Marathwada & neighbourhoodat 0.9 km above mean sea level persists.\nAn upper air cyclonic circulation lies over East Uttar Pradesh & neighbourhoodat 1.5 km above mean sea level.\nA feeble Western Disturbance likely to affect western Himalayan region from 16th December, followed by another Western Disturbance from 18th December 2026.\nThe trough from Bihar to East Bangladesh across Sub-Himalayan West Bengal at 0.9 km above mean sea level has become less marked. Weather Outlook for subsequent 3 days Isolated light rainfall/snowfall likley over Jammu-Kashmir-Ladakh-Gilgit-Baltistan-Muzaffarabad and Arunachal Pradesh.",
+  "met_analysis": "The Low Pressure Area [Remnant of Severe Cyclonic Storm 'Kaani'] over West Equatorial Indian Ocean & adjoining Southeast Arabian Sea persisted over the same region at 0530 hrs IST of today, the 16th December 2026. The associated cyclonic circulation extends upto 5.8 km above mean sea level.\nThe upper air cyclonic circulation over central Assam & neighbourhood at 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over East Equatorial Indian Ocean & adjoining Southeast Bay of Bengal extending upto 5.8 km above mean sea level persists.\nThe feeble Western Disturbance as a trough in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 60°E to the north of Lat. 32°N. Another Western Disturbance likely to affect northwest Himalayan region from 18th December 2026.\nThe upper air cyclonic circulation over North Gujarat & neighbourhood at 1.5 km above mean sea level has become less marked. Weather Outlook for subsequent 3 days Isolated light rainfall/snowfall likley over Jammu-Kashmir-Ladakh-Gilgit-Baltistan-Muzaffarabad and Arunachal Pradesh.",
   "systems": {
     "priority": [
       {
         "type": "Low Pressure Area",
         "status": "active",
-        "location": "West Equatorial Indian Ocean & adjoining Southeast Arabian Sea weakened into a Low Pressure area over the same region",
-        "raw_text": "The Well-Marked Low Pressure Area [Remnant of Severe Cyclonic Storm 'Kaani'] over West Equatorial Indian Ocean & adjoining Southeast Arabian Sea weakened into a Low Pressure area over the same region at 0830 hrs IST of today, the 14th December 2026. The associated cyclonic circulation extends upto 5.8 km above mean sea level."
-      },
-      {
-        "type": "Western Disturbance",
-        "raw_text": "The Western Disturbance as a trough in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 76°E to the north of Lat. 32°N persists.",
-        "form": "trough_in_westerlies",
-        "axis": "along Long. 76°E to the north of Lat. 32°N",
-        "level": {
-          "type": "single",
-          "min": 5.8,
-          "display": "5.8 km above MSL"
-        }
+        "location": "West Equatorial Indian Ocean & adjoining Southeast Arabian Sea persisted over the same region",
+        "raw_text": "The Low Pressure Area [Remnant of Severe Cyclonic Storm 'Kaani'] over West Equatorial Indian Ocean & adjoining Southeast Arabian Sea persisted over the same region at 0530 hrs IST of today, the 16th December 2026. The associated cyclonic circulation extends upto 5.8 km above mean sea level."
       }
     ],
     "uac": [
@@ -37,48 +26,27 @@
         "type": "Upper Air Cyclonic Circulation",
         "location": "central Assam & neighbourhood",
         "level": {
-          "type": "range",
-          "min": 0.9,
-          "max": 1.5,
-          "display": "0.9–1.5 km above MSL"
-        },
-        "raw_text": "The upper air cyclonic circulation over central Assam & neighbourhood between 0.9 & 1.5 km above mean sea level persists."
-      },
-      {
-        "type": "Upper Air Cyclonic Circulation",
-        "location": "Mizoram & neighbourhood and",
-        "level": {
-          "type": "upto",
-          "max": 1.5,
-          "display": "upto 1.5 km above MSL"
-        },
-        "raw_text": "An upper air cyclonic circulation lies over Mizoram & neighbourhood andextends upto 1.5 km above mean sea level."
-      },
-      {
-        "type": "Upper Air Cyclonic Circulation",
-        "location": "Marathwada & neighbourhood",
-        "level": {
-          "type": "single",
-          "min": 0.9,
-          "display": "0.9 km above MSL"
-        },
-        "raw_text": "The upper air cyclonic circulation over Marathwada & neighbourhoodat 0.9 km above mean sea level persists."
-      },
-      {
-        "type": "Upper Air Cyclonic Circulation",
-        "location": "East Uttar Pradesh & neighbourhood",
-        "level": {
           "type": "single",
           "min": 1.5,
           "display": "1.5 km above MSL"
         },
-        "raw_text": "An upper air cyclonic circulation lies over East Uttar Pradesh & neighbourhoodat 1.5 km above mean sea level."
+        "raw_text": "The upper air cyclonic circulation over central Assam & neighbourhood at 1.5 km above mean sea level persists."
+      },
+      {
+        "type": "Upper Air Cyclonic Circulation",
+        "location": "East Equatorial Indian Ocean & adjoining Southeast Bay of Bengal",
+        "level": {
+          "type": "upto",
+          "max": 5.8,
+          "display": "upto 5.8 km above MSL"
+        },
+        "raw_text": "The upper air cyclonic circulation over East Equatorial Indian Ocean & adjoining Southeast Bay of Bengal extending upto 5.8 km above mean sea level persists."
       }
     ],
     "other_troughs": [],
     "suppressed_count": 2,
     "unclassified": [
-      "A feeble Western Disturbance likely to affect western Himalayan region from 16th December, followed by another Western Disturbance from 18th December 2026."
+      "The feeble Western Disturbance as a trough in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 60°E to the north of Lat. 32°N. Another Western Disturbance likely to affect northwest Himalayan region from 18th December 2026."
     ],
     "validation": {
       "warnings_count": 0,
@@ -86,5 +54,5 @@
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-14 14:46 IST"
+  "fetched_at": "2026-12-16 09:39 IST"
 }
