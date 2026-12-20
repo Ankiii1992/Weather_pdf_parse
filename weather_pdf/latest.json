@@ -1,8 +1,8 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/ec78081a2f008597b69f4218f241ecf1.pdf",
-  "last_updated": "08:40 PM IST",
-  "slot": "night",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/297fe82828dca3d43a771bd965ad6725.pdf",
+  "last_updated": "08:35 AM IST",
+  "slot": "morning",
   "bulletin_date": null,
   "bulletin": {
     "morning": null,
@@ -11,15 +11,9 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The well-marked low-pressure area over East Equatorial Indian Ocean & adjoining areas of Southwest Bay of Bengal persisted over the same region at 1730 hrs IST of today, the 19th December. It is likely to move nearly westwards and intensify into a Depression over southwest Bay of Bengal & adjoining East Equatorial Indian Ocean around 21st December, 2026. The associated cyclonic circulation extends upto 5.8 km above mean sea level.\nThe upper air cyclonic circulation over West Equatorial Indian Ocean & adjoining areas of southwest Arabian Sea extending upto 3.1 km above mean sea level persists.\nThe east-west trough from northeast Uttar Pradesh to Mizoram across Bihar, north Gangetic West Bengal, Bangladesh, Southeast Assam extending upto 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over Sikkim & neighbourhood at 3.1 km above mean sea level persists.\nThe upper air cyclonic circulation over south Keralam & neighbourhood between 0.9 & 1.5 km above mean sea level persists.\nThe western disturbance as a cyclonic circulation over southwest Iran & neighbourhood now lies over Central Iran & neighbourhood between 3.1 & 4.5 km above mean sea level with the trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 50°E to the north of Lat. 22°N.\nA feeble western disturbance as a cyclonic circulation lies over North Pakistan & adjoining Jammu division at 3.1 km above mean sea level. Another Western Disturbance likely to affect northwest India from the night of, 22nd December 2026.",
+  "met_analysis": "The upper air cyclonic circulation over West Equatorial Indian Ocean & adjoining areas of southwest Arabian Sea extending upto 3.1 km above mean sea level persists.\nThe east-west trough from northeast Uttar Pradesh to Mizoram across Bihar, north Gangetic West Bengal, Bangladesh, Southeast Assam extending upto 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over Sikkim & neighbourhood now lies over South Assam & neighbourhood at 3.1 km above mean sea level.\nThe upper air cyclonic circulation over south Keralam & neighbourhood between 0.9 & 1.5 km above mean sea level persists.\nThe western disturbance as a cyclonic circulation over Central Iran & neighbourhood between 3.1 & 4.5 km above mean sea level persists with the trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 52°E to the north of Lat. 22°N.\nThe feeble western disturbance as a cyclonic circulation over North Pakistan & adjoining Jammu division at 3.1 km above mean sea level persists. Another Western Disturbance likely to affect northwest India from the night of, 22nd December 2026.",
   "systems": {
     "priority": [
-      {
-        "type": "Low Pressure Area",
-        "status": "active",
-        "location": "East Equatorial Indian Ocean & adjoining areas of Southwest Bay of Bengal persisted over the same region",
-        "raw_text": "The well-marked low-pressure area over East Equatorial Indian Ocean & adjoining areas of Southwest Bay of Bengal persisted over the same region at 1730 hrs IST of today, the 19th December. It is likely to move nearly westwards and intensify into a Depression over southwest Bay of Bengal & adjoining East Equatorial Indian Ocean around 21st December, 2026. The associated cyclonic circulation extends upto 5.8 km above mean sea level."
-      },
       {
         "type": "East-West Trough",
         "extent": "northeast Uttar Pradesh to Mizoram",
@@ -33,7 +27,7 @@
       },
       {
         "type": "Western Disturbance",
-        "raw_text": "The western disturbance as a cyclonic circulation over southwest Iran & neighbourhood now lies over Central Iran & neighbourhood between 3.1 & 4.5 km above mean sea level with the trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 50°E to the north of Lat. 22°N.",
+        "raw_text": "The western disturbance as a cyclonic circulation over Central Iran & neighbourhood between 3.1 & 4.5 km above mean sea level persists with the trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level now runs roughly along Long. 52°E to the north of Lat. 22°N.",
         "form": "cyclonic_circulation",
         "location": "Central Iran & neighbourhood",
         "level": {
@@ -65,13 +59,13 @@
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "Sikkim & neighbourhood",
+        "location": "South Assam & neighbourhood",
         "level": {
           "type": "single",
           "min": 3.1,
           "display": "3.1 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over Sikkim & neighbourhood at 3.1 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over Sikkim & neighbourhood now lies over South Assam & neighbourhood at 3.1 km above mean sea level."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
@@ -88,7 +82,7 @@
     "other_troughs": [],
     "suppressed_count": 1,
     "unclassified": [
-      "A feeble western disturbance as a cyclonic circulation lies over North Pakistan & adjoining Jammu division at 3.1 km above mean sea level. Another Western Disturbance likely to affect northwest India from the night of, 22nd December 2026."
+      "The feeble western disturbance as a cyclonic circulation over North Pakistan & adjoining Jammu division at 3.1 km above mean sea level persists. Another Western Disturbance likely to affect northwest India from the night of, 22nd December 2026."
     ],
     "validation": {
       "warnings_count": 0,
@@ -96,5 +90,5 @@
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-20 08:04 IST"
+  "fetched_at": "2026-12-20 14:21 IST"
 }
