@@ -1,8 +1,8 @@
 {
   "success": true,
-  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/2e6fe01e8d5ac27aa9af9241d98da4ee.pdf",
-  "last_updated": "04:40 PM IST",
-  "slot": "evening",
+  "pdf_url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/4e47930ffa25a8d1203a1b9f2ff47139.pdf",
+  "last_updated": "10:20 PM IST",
+  "slot": "night",
   "bulletin_date": null,
   "bulletin": {
     "morning": null,
@@ -11,20 +11,20 @@
     "night": null
   },
   "nlm_coords": null,
-  "met_analysis": "The Well Marked Low Pressure Area over southwest Bay of Bengal and adjoining East Equatorial Indian Ocean persisted over the same region at 1430 hrs IST of today, the 20th December. It is likely to move slowly west-northwestwards and intensify into a Depression over the same region during next 24 hours. The associated cyclonic circulation extends upto 5.8 km above mean sea level.\nThe western disturbance as a cyclonic circulation over Central Iran & neighbourhood between 3.1 & 4.5 km above mean sea level persists with the trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level roughly from Lat 50°N/ Lon 62°E to Lat 15°N/ Lon 45°E persists. It is likely to move East-northeastwards and affect western Himalayan region till 22nd December with peak activity on 20th -21st December. Another western disturbance as a cyclonic circulation over Jammu division at 3.1 km above mean sea level persists. It is likely to merge with the above western disturbance during next 24 hours.\nThe upper air cyclonic circulation over West Equatorial Indian Ocean & adjoining areas of southwest Arabian Sea at 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over South Assam & neighbourhood at 3.1 km above mean sea level persists.\nThe upper air cyclonic circulation over south Keralam & neighbourhood persists at 0.9 above mean sea level persists.\nThe upper air cyclonic circulation over East Uttar Pradesh & neighbourhood at 0.9 km above mean sea level persists.\nThe upper air cyclonic circulation over south Bangladesh & neighbourhood at 1.5 km above mean sea level persists.\nA fresh active western disturbance likely to affect northwest India from the night of 23rd December 2026 with peak activity on 25th & 26th December.",
+  "met_analysis": "The Well Marked Low Pressure Area over southwest Bay of Bengal and adjoining East Equatorial Indian Ocean persisted over the same region at 1730 hrs IST of today, the 20th December. It is likely to move slowly west-northwestwards and intensify into a Depression over the same region during next 24 hours. The associated cyclonic circulation extends upto 5.8 km above mean sea level.\nThe western disturbance seen as a cyclonic circulation lies over East Iran & neighbourhood between 3.1 & 4.5 km above mean sea level with the trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level runs roughly from Lat 50°N/ Lon 63°E to Lat 15°N/ Lon 46°E. It is likely to move East-northeastwards and affect western Himalayan region till 22nd December with peak activity on 20th -21st December. Another western disturbance as a cyclonic circulation over Jammu division at 3.1 km above mean sea level persists. It is likely to merge with the above western disturbance during next 24 hours.\nThe upper air cyclonic circulation over West Equatorial Indian Ocean & adjoining areas of southwest Arabian Sea at 1.5 km above mean sea level persists.\nThe upper air cyclonic circulation over South Assam & neighbourhood at 3.1 km above mean sea level persists.\nThe upper air cyclonic circulation over south Keralam & neighbourhood persists at 0.9 above mean sea level persists.\nThe upper air cyclonic circulation over East Uttar Pradesh & neighbourhood lies over Northeast Uttar Pradesh and adjoining Bihar and extends upto 1.5 km above mean sea level.\nThe upper air cyclonic circulation over south Bangladesh & neighbourhood at 1.5 km above mean sea level persists. Strong northeast monsoon condition over southwest Bay of Bengal and east equatorial Indian ocean likely to continue during next 2-3 days.\nA fresh active western disturbance likely to affect northwest India from the night of 23rd December 2026 with peak activity on 25th & 26th December.",
   "systems": {
     "priority": [
       {
         "type": "Low Pressure Area",
         "status": "active",
         "location": "southwest Bay of Bengal and adjoining East Equatorial Indian Ocean persisted over the same region",
-        "raw_text": "The Well Marked Low Pressure Area over southwest Bay of Bengal and adjoining East Equatorial Indian Ocean persisted over the same region at 1430 hrs IST of today, the 20th December. It is likely to move slowly west-northwestwards and intensify into a Depression over the same region during next 24 hours. The associated cyclonic circulation extends upto 5.8 km above mean sea level."
+        "raw_text": "The Well Marked Low Pressure Area over southwest Bay of Bengal and adjoining East Equatorial Indian Ocean persisted over the same region at 1730 hrs IST of today, the 20th December. It is likely to move slowly west-northwestwards and intensify into a Depression over the same region during next 24 hours. The associated cyclonic circulation extends upto 5.8 km above mean sea level."
       },
       {
         "type": "Western Disturbance",
-        "raw_text": "The western disturbance as a cyclonic circulation over Central Iran & neighbourhood between 3.1 & 4.5 km above mean sea level persists with the trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level roughly from Lat 50°N/ Lon 62°E to Lat 15°N/ Lon 45°E persists. It is likely to move East-northeastwards and affect western Himalayan region till 22nd December with peak activity on 20th -21st December. Another western disturbance as a cyclonic circulation over Jammu division at 3.1 km above mean sea level persists. It is likely to merge with the above western disturbance during next 24 hours.",
+        "raw_text": "The western disturbance seen as a cyclonic circulation lies over East Iran & neighbourhood between 3.1 & 4.5 km above mean sea level with the trough aloft in middle & upper tropospheric westerlies with its axis at 5.8 km above mean sea level runs roughly from Lat 50°N/ Lon 63°E to Lat 15°N/ Lon 46°E. It is likely to move East-northeastwards and affect western Himalayan region till 22nd December with peak activity on 20th -21st December. Another western disturbance as a cyclonic circulation over Jammu division at 3.1 km above mean sea level persists. It is likely to merge with the above western disturbance during next 24 hours.",
         "form": "cyclonic_circulation",
-        "location": "Central Iran & neighbourhood",
+        "location": "East Iran & neighbourhood",
         "level": {
           "type": "range",
           "min": 3.1,
@@ -62,13 +62,13 @@
       },
       {
         "type": "Upper Air Cyclonic Circulation",
-        "location": "East Uttar Pradesh & neighbourhood",
+        "location": "Northeast Uttar Pradesh and adjoining Bihar",
         "level": {
-          "type": "single",
-          "min": 0.9,
-          "display": "0.9 km above MSL"
+          "type": "upto",
+          "max": 1.5,
+          "display": "upto 1.5 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over East Uttar Pradesh & neighbourhood at 0.9 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over East Uttar Pradesh & neighbourhood lies over Northeast Uttar Pradesh and adjoining Bihar and extends upto 1.5 km above mean sea level."
       },
       {
         "type": "Upper Air Cyclonic Circulation",
@@ -78,7 +78,7 @@
           "min": 1.5,
           "display": "1.5 km above MSL"
         },
-        "raw_text": "The upper air cyclonic circulation over south Bangladesh & neighbourhood at 1.5 km above mean sea level persists."
+        "raw_text": "The upper air cyclonic circulation over south Bangladesh & neighbourhood at 1.5 km above mean sea level persists. Strong northeast monsoon condition over southwest Bay of Bengal and east equatorial Indian ocean likely to continue during next 2-3 days."
       }
     ],
     "other_troughs": [],
@@ -92,5 +92,5 @@
     }
   },
   "mjo": null,
-  "fetched_at": "2026-12-20 20:29 IST"
+  "fetched_at": "2026-12-21 00:31 IST"
 }
